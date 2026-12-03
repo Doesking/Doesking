@@ -49,12 +49,12 @@ I build embedded systems software on MCUs by day, and design, ship, and maintain
 ---
 
 <!--START_SECTION:activity-->
-### 📡 Recent Activity
+1. 🎉 Merged PR [#17](https://github.com/Doesking/ai-ppt-desktop/pull/17) in [Doesking/ai-ppt-desktop](https://github.com/Doesking/ai-ppt-desktop)
 
-_此区域由自动化流程定期更新，展示最近真实的开发动态（而非一次性写死的文字）。首次启用前会显示下方的占位内容。_
+2. 🎉 Merged PR [#16](https://github.com/Doesking/ai-ppt-desktop/pull/16) in [Doesking/ai-ppt-desktop](https://github.com/Doesking/ai-ppt-desktop)
 
-- 🔧 正在持续打磨 ResumeCraft / AI PPT Desktop / EasyCut 三款独立产品
-- 🤝 关注 LVGL / Flutter Desktop 生态，欢迎协作或 PR 交流
+3. 🎉 Merged PR [#12](https://github.com/Doesking/easycut/pull/12) in [Doesking/easycut](https://github.com/Doesking/easycut)
+4. 🎉 Merged PR [#11](https://github.com/Doesking/easycut/pull/11) in [Doesking/easycut](https://github.com/Doesking/easycut)
 <!--END_SECTION:activity-->
 
 ---
