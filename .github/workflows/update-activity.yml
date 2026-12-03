@@ -6,12 +6,16 @@ on:
   workflow_dispatch: {}
 
 jobs:
-  update-readme:
+  build:
     runs-on: ubuntu-latest
+    name: Update README with recent activity
     permissions:
       contents: write
     steps:
       - uses: actions/checkout@v4
-      - uses: ReadmeActivity/ReadmeActivity@main
-        with:
+      - uses: jamesgeorge007/github-activity-readme@master
+        env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        with:
+          COMMIT_MSG: "docs: README 最近动态自动更新"
+          MAX_LINES: 10
