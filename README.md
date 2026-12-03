@@ -1,6 +1,12 @@
-# Hi, I'm Jalen 👋
+<div align="center">
 
-**Embedded Systems Engineer · AI-Assisted Builder · Open Source Developer**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0A0A0F,100:6366F1&height=200&section=header&text=Hi,%20I'm%20Jalen&fontSize=48&fontColor=F0F0F5&animation=fadeIn&fontAlignY=38&desc=Embedded%20Systems%20Engineer%20%C2%B7%20AI-Assisted%20Builder%20%C2%B7%20Open%20Source%20Developer&descAlignY=58&descSize=18&descColor=A0A0B0" width="100%"/>
+
+<a href="https://github.com/Doesking">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&width=600&lines=Building+embedded+GUI+by+day+%F0%9F%94%A7;Shipping+AI-powered+products+by+night+%F0%9F%9A%80;Local-first+%C2%B7+privacy-first+%C2%B7+MIT+licensed+%E2%AD%90" alt="Typing SVG" />
+</a>
+
+</div>
 
 I build embedded systems software on MCUs by day, and design, ship, and maintain independent AI-powered products by night — from concept to release, end to end.
 
@@ -11,39 +17,52 @@ I build embedded systems software on MCUs by day, and design, ship, and maintain
 ### 🛠️ Tech Stack
 
 **Embedded / Automotive**
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![CAN FD](https://img.shields.io/badge/CAN_FD-grey?style=flat-square)
-![UDS](https://img.shields.io/badge/UDS-grey?style=flat-square)
-![AUTOSAR](https://img.shields.io/badge/AUTOSAR-004A99?style=flat-square)
-![ISO 26262](https://img.shields.io/badge/ISO_26262-grey?style=flat-square)
-![LVGL](https://img.shields.io/badge/LVGL-FF6B00?style=flat-square)
-![AWTK](https://img.shields.io/badge/AWTK-grey?style=flat-square)
+![C](https://img.shields.io/badge/C-6366F1?style=flat-square&logo=c&logoColor=white)
+![CAN FD](https://img.shields.io/badge/CAN_FD-1A1A25?style=flat-square)
+![UDS](https://img.shields.io/badge/UDS-1A1A25?style=flat-square)
+![AUTOSAR](https://img.shields.io/badge/AUTOSAR-4F46E5?style=flat-square)
+![ISO 26262](https://img.shields.io/badge/ISO_26262-1A1A25?style=flat-square)
+![LVGL](https://img.shields.io/badge/LVGL-818CF8?style=flat-square)
+![AWTK](https://img.shields.io/badge/AWTK-1A1A25?style=flat-square)
 
 **AI & Product Development**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Vue3](https://img.shields.io/badge/Vue3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-6366F1?style=flat-square&logo=python&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-4F46E5?style=flat-square&logo=flutter&logoColor=white)
+![Vue3](https://img.shields.io/badge/Vue3-818CF8?style=flat-square&logo=vuedotjs&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-6366F1?style=flat-square&logo=nestjs&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-1A1A25?style=flat-square&logo=javascript&logoColor=F7DF1E)
 
 ---
 
 ### 🚀 Featured Projects
 
-| Project | Description | Highlights | Stack |
+| Project | Description | Highlights | Status |
 |---|---|---|---|
-| **[ResumeCraft](https://github.com/Doesking/ResumeCraft)** | Local-first, zero-dependency, single-file Chinese resume builder — switch between campus/social-hire templates, role-tailored content, PDF/Word export | Fully self-contained — no backend, no data upload, runs entirely client-side | JavaScript |
-| **[AI PPT Desktop](https://github.com/Doesking/ai-ppt-desktop)** | Voice/video → slide deck in one step; cross-platform desktop app with smart templates, brand asset management, and team collaboration | Cross-platform build (macOS/Windows/Linux) from a single Flutter codebase | Flutter Desktop |
-| **[EasyCut](https://github.com/Doesking/EasyCut)** | One-stop AI video editing pipeline for corporate promo videos — automatic scene detection, LUT color grading, XML export for professional NLEs | End-to-end pipeline from raw footage to edit-ready export | — |
+| **[ResumeCraft](https://github.com/Doesking/resume-craft)** | Local-first, zero-dependency, single-file Chinese resume builder — switch between campus/social-hire templates, role-tailored content, PDF/Word export | Fully self-contained — no backend, no data upload, runs entirely client-side | ![last commit](https://img.shields.io/github/last-commit/Doesking/resume-craft?style=flat-square&color=6366F1&label=updated) ![issues](https://img.shields.io/github/issues/Doesking/resume-craft?style=flat-square&color=818CF8&label=issues) |
+| **[AI PPT Desktop](https://github.com/Doesking/ai-ppt-desktop)** | Voice/video → slide deck in one step; cross-platform desktop app with smart templates, brand asset management, and team collaboration | Cross-platform build (macOS/Windows/Linux) from a single Flutter codebase | ![last commit](https://img.shields.io/github/last-commit/Doesking/ai-ppt-desktop?style=flat-square&color=6366F1&label=updated) ![issues](https://img.shields.io/github/issues/Doesking/ai-ppt-desktop?style=flat-square&color=818CF8&label=issues) |
+| **[EasyCut](https://github.com/Doesking/easycut)** | One-stop AI video editing pipeline for corporate promo videos — automatic scene detection, LUT color grading, XML export for professional NLEs | End-to-end pipeline from raw footage to edit-ready export | ![last commit](https://img.shields.io/github/last-commit/Doesking/easycut?style=flat-square&color=6366F1&label=updated) ![issues](https://img.shields.io/github/issues/Doesking/easycut?style=flat-square&color=818CF8&label=issues) |
 
 ⭐ All projects: **local-first priority · no data leaves the device · MIT licensed**
+
+> 上面的"updated / issues"徽章会随仓库实际状态自动刷新，不需要手动维护 —— 这代表仓库在被持续使用和维护，而不是发布后就搁置。
+
+---
+
+<!--START_SECTION:activity-->
+### 📡 Recent Activity
+
+_此区域由自动化流程定期更新，展示最近真实的开发动态（而非一次性写死的文字）。首次启用前会显示下方的占位内容。_
+
+- 🔧 正在持续打磨 ResumeCraft / AI PPT Desktop / EasyCut 三款独立产品
+- 🤝 关注 LVGL / Flutter Desktop 生态，欢迎协作或 PR 交流
+<!--END_SECTION:activity-->
 
 ---
 
 ### 📊 GitHub Stats
 
-![Jalen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Doesking&show_icons=true&theme=default&hide_title=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Doesking&layout=compact)
+![Jalen's GitHub stats](https://github-readme-stats.vercel.app/api?username=Doesking&show_icons=true&theme=dark&hide_title=true&bg_color=0A0A0F&title_color=6366F1&icon_color=818CF8&text_color=A0A0B0&border_color=2A2A38)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Doesking&layout=compact&theme=dark&bg_color=0A0A0F&title_color=6366F1&text_color=A0A0B0&border_color=2A2A38)
 
 ---
 
@@ -53,3 +72,7 @@ I build embedded systems software on MCUs by day, and design, ship, and maintain
 - 🔧 Building in public · 🚀 Shipping with AI
 
 **Current focus:** turning side projects into products other developers actually star, use, and contribute to.
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:0A0A0F&height=100&section=footer" width="100%"/>
+</div>
