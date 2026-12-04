@@ -50,12 +50,12 @@ I build embedded systems software on MCUs by day, and design, ship, and maintain
 ---
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#17](https://github.com/Doesking/ai-ppt-desktop/pull/17) in [Doesking/ai-ppt-desktop](https://github.com/Doesking/ai-ppt-desktop)
+1. 💪 Opened PR [#40](https://github.com/Doesking/resume-craft/pull/40) in [Doesking/resume-craft](https://github.com/Doesking/resume-craft)
 
-2. 🎉 Merged PR [#16](https://github.com/Doesking/ai-ppt-desktop/pull/16) in [Doesking/ai-ppt-desktop](https://github.com/Doesking/ai-ppt-desktop)
+2. 💪 Opened PR [#14](https://github.com/Doesking/easycut/pull/14) in [Doesking/easycut](https://github.com/Doesking/easycut)
 
-3. 🎉 Merged PR [#12](https://github.com/Doesking/easycut/pull/12) in [Doesking/easycut](https://github.com/Doesking/easycut)
-4. 🎉 Merged PR [#11](https://github.com/Doesking/easycut/pull/11) in [Doesking/easycut](https://github.com/Doesking/easycut)
+3. 💪 Opened PR [#20](https://github.com/Doesking/ai-ppt-desktop/pull/20) in [Doesking/ai-ppt-desktop](https://github.com/Doesking/ai-ppt-desktop)
+4. 🗣 Commented on [#21](https://github.com/Doesking/lecturekit-cli/pull/21#issuecomment-7406534572) in [Doesking/lecturekit-cli](https://github.com/Doesking/lecturekit-cli)
 <!--END_SECTION:activity-->
 
 ---
