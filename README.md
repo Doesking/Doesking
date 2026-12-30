@@ -51,12 +51,12 @@ I build embedded systems software on MCUs by day, and design, ship, and maintain
 ---
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#14](https://github.com/RxinnotRstar/Rxinns-video-museum/issues/14#issuecomment-7983253957) in [RxinnotRstar/Rxinns-video-museum](https://github.com/RxinnotRstar/Rxinns-video-museum)
+1. 🎉 Merged PR [#1](https://github.com/Doesking/Doesking/pull/1) in [Doesking/Doesking](https://github.com/Doesking/Doesking)
 
-2. 🎉 Merged PR [#497](https://github.com/FROWNINGdev/orm-lens/pull/497) in [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens)
+2. 🎉 Merged PR [#1](https://github.com/Doesking/checkers-4kb-python/pull/1) in [Doesking/checkers-4kb-python](https://github.com/Doesking/checkers-4kb-python)
 
-3. 💪 Opened PR [#497](https://github.com/FROWNINGdev/orm-lens/pull/497) in [FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens)
-4. 💪 Opened PR [#40](https://github.com/Doesking/resume-craft/pull/40) in [Doesking/resume-craft](https://github.com/Doesking/resume-craft)
+3. 🎉 Merged PR [#1](https://github.com/Doesking/nonogram-solver/pull/1) in [Doesking/nonogram-solver](https://github.com/Doesking/nonogram-solver)
+4. 🎉 Merged PR [#1](https://github.com/Doesking/muse-vx-ilink-skill/pull/1) in [Doesking/muse-vx-ilink-skill](https://github.com/Doesking/muse-vx-ilink-skill)
 <!--END_SECTION:activity-->
 
 ---
